@@ -1,0 +1,126 @@
+[Welcome to the colorbrewer wiki!](https://github.com/barionleg/colorbrewerY/wiki/)
+
+https://barionleg.github.io/colorbrewerY/
+
+![image](https://github.com/barionleg/colorbrewerY/assets/102619282/ae559589-3931-4254-8fff-63f30d1cf35f)
+
+![image](https://github.com/barionleg/colorbrewerY/assets/102619282/a52496a9-4c1f-4496-9c5f-b5216c4fca5d)
+
+https://barionleg.github.io/colorbrewerY/Clock/index.html
+
+![image](https://github.com/barionleg/colorbrewerY/assets/102619282/05d92580-63e2-4bc8-bb72-24a3fbe2d205)
+
+https://barionleg.github.io/colorbrewerY/Area_ChAR_dt/index.html
+
+https://barionleg.github.io/colorbrewerY/1882/index.html
+
+![image](https://github.com/barionleg/colorbrewerY/assets/102619282/24959b96-35d6-4144-918e-69d158c933cb)
+
+moving noise
+
+https://barionleg.github.io/colorbrewerY/canvas_random_noise/index.html
+
+
+![image](https://github.com/barionleg/colorbrewerY/assets/102619282/e326efd5-365b-4247-8b4d-248a3f727229)
+
+
+https://barionleg.github.io/colorbrewerY/learnmore/credits.html
+
+https://barionleg.github.io/colorbrewerY/learnmore/schemes.html
+
+https://barionleg.github.io/colorbrewerY/learnmore/schemes_full.html
+
+![image](https://github.com/barionleg/colorbrewerY/assets/102619282/ff9cadc8-83fa-42a6-ad62-f1be94883b0a)
+
+
+https://barionleg.github.io/colorbrewerY/learnmore/downloads.html
+
+see .js .json & .css colorbrevers
+
+https://barionleg.github.io/colorbrewerY/learnmore/howtouse.html
+
+![image](https://github.com/barionleg/colorbrewerY/assets/102619282/71e0b727-a9e6-4f57-b468-b3d5f8a19d36)
+
+https://barionleg.github.io/colorbrewerY/flash/history/historyFrame.html
+
+https://barionleg.github.io/colorbrewerY/learnmore/usability.html
+
+![image](https://github.com/barionleg/colorbrewerY/assets/102619282/ce1298a9-2842-404f-bc14-802b006ca18b)
+
+https://barionleg.github.io/colorbrewerY/export/colorbrewer.js
+
+![image](https://github.com/barionleg/colorbrewerY/assets/102619282/69c4ecb3-29d8-40d5-8f52-bb86fc26ca9f)
+
+https://barionleg.github.io/colorbrewerY/export/colorbrewer.json
+
+![image](https://github.com/barionleg/colorbrewerY/assets/102619282/d161c2cc-d92d-483e-a778-0f8e838bab36)
+
+https://barionleg.github.io/colorbrewerY/export/colorbrewer.css
+
+![image](https://github.com/barionleg/colorbrewerY/assets/102619282/2ddaeb03-6ef0-4d28-9d2e-2ef5f2c0a68d)
+
+
+Выбор количества классов данных является важной частью дизайна карты. Увеличение количества классов данных приведет к созданию более «информационно насыщенной» карты за счет уменьшения объема обобщения данных. Однако слишком большое количество классов данных может перегрузить читателя карты информацией и отвлечь его от наблюдения общих тенденций в распределении. Кроме того, большое количество классов может поставить под угрозу читаемость карты: большее количество классов требует большего количества цветов, которые становится все труднее отличить друг от друга.
+
+Многие картографы советуют использовать для картограммы пять-семь классов. Карты изолиний или картограммы с очень регулярными пространственными структурами могут безопасно использовать больше классов данных, поскольку похожие цвета видны рядом друг с другом, что облегчает их различение.
+
+https://barionleg.github.io/colorbrewerY/learnmore/number.html
+
+https://en.wikipedia.org/wiki/Color_theory
+
+https://upload.wikimedia.org/wikipedia/commons/7/7c/GoetheFarbkreis.jpg
+
+Цветовой круг [Гете из его ](https://en.wikipedia.org/wiki/Johann_Wolfgang_von_Goethe)[«Теории цвета» 1810 года.](https://en.wikipedia.org/wiki/Theory_of_Colours)
+
+![image](https://github.com/barionleg/colorbrewerY/assets/102619282/079d4294-01f8-4679-916e-acb21c2b1879)
+
+[![image](https://github.com/barionleg/colorbrewerY/assets/102619282/eee92690-14aa-48c0-ad27-e298f0168ea2)
+](https://upload.wikimedia.org/wikipedia/commons/1/15/Color_diagram_Charles_Hayter.jpg)
+
+Страница из 1826 года. Новый практический трактат о трёх примитивных цветах, считающихся идеальной системой элементарной информации, Чарльз [Хейтер.](https://en.wikipedia.org/wiki/Charles_Hayter)
+
+![Munsell_1943_color_solid_cylindrical_coordinates_gray](https://github.com/barionleg/colorbrewerY/assets/102619282/3903a10d-d563-410b-9e71-83d16f29068b)
+
+Munsell_1943_color_solid_cylindrical_coordinates
+
+[Цветовая система Манселла](https://en.wikipedia.org/wiki/Munsell_color_system) 1905 года представляет цвета с использованием трех цветообразующих атрибутов: значения (яркости), [насыщенности и оттенка .](https://raw.githubusercontent.com/barionleg/colorbrewerY/master/1882/d5/Munsell-system.svg)
+
+![image](https://github.com/barionleg/colorbrewerY/assets/102619282/d4ac607d-9371-4e63-96aa-884f7a673b63)
+
+«Хроматическая диаграмма» [Шеврёля 1855 года, основанная на ](https://en.wikipedia.org/wiki/Michel_Eug%C3%A8ne_Chevreul)[цветовой модели RYB](https://en.wikipedia.org/wiki/RYB_color_model) , показывающая [дополнительные цвета](https://en.wikipedia.org/wiki/Complementary_colors) и другие отношения.
+
+![image](https://github.com/barionleg/colorbrewerY/assets/102619282/868dc763-0007-493e-9780-fa7b7c5b948d)
+
+Первичные, вторичные и третичные цвета [цветовой модели RYB.](https://en.wikipedia.org/wiki/RYB_color_model)
+
+[Аддитивное смешивание цветов](https://en.wikipedia.org/wiki/Additive_color) (например, в компьютере)
+
+![image](https://github.com/barionleg/colorbrewerY/assets/102619282/0afa55fd-9f3f-4b8f-894c-11ca4bfe0eb0) 
+![image](https://github.com/barionleg/colorbrewerY/assets/102619282/d3681445-0030-489c-ac23-b503afd12d44)
+
+[Субтрактивное](https://en.wikipedia.org/wiki/Subtractive_color) смешивание цветов (например, в принтере)
+
+Это изображение демонстрирует принцип субтрактивного смешения цветов и не предназначено для демонстрации цветового пространства CMYK. Оригинал Майка Хорвата.
+
+![image](https://github.com/barionleg/colorbrewerY/assets/102619282/b862f6d9-05c6-4d70-98d1-8211c9357d29)
+
+Игнац Шиффермюллер, Versuch eines Farbensystems (Вена, 1772 г.), фото I.
+
+![image](https://github.com/barionleg/colorbrewerY/assets/102619282/0e495892-4a04-4cfb-997b-7a140f3bfaa0)
+
+Георг Кристоф Лихтенберг. Геттинген, 1775 г., пластина III.
+
+
+[more links](https://github.com/search?q=repo%3Aaxismaps%2Fcolorbrewer++language%3AHTML&type=code)
+
+[ext ARchiverad](https://web.archive.org/web/20210211022843/http://www.personal.psu.edu/faculty/c/a/cab38/Brewer_pubs.html)
+
+https://barionleg.github.io/colorbrewerY/learnmore/ColorScHome_uR.pdf
+
+![image](https://github.com/barionleg/colorbrewerY/assets/102619282/b5879738-9c02-44e7-ad28-a8321b737311)
+
+Ёn_gli_sch version b.IRLANd
+
+https://barionleg.github.io/colorbrewerY/learnmore/ColorScHome.pdf
+
+
