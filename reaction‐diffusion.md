@@ -1,4 +1,5 @@
-Welcome to the reaction-diffusion wiki!
+[Welcome to the reaction-diffusion wiki!
+](https://github.com/barionleg/reaction-diffusion/wiki)
 
 list:
 
